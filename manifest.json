@@ -1,0 +1,18 @@
+{
+  "name": "Kairo Studio \u2014 Dual-Mode Research, Essay & STEM Studio",
+  "short_name": "Kairo Studio",
+  "description": "Full Dual-Mode (Honor + God Mode) K-PhD Essay Writer, Research Compiler, Plagiarism Checker, Class Binder, Code/STEM Lab, Mock Exams & Firebase Sync.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#060b16",
+  "theme_color": "#060b16",
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
